@@ -24,6 +24,7 @@ This repository contains the data and results of a capstone project on how large
 │       ├── places_llm.csv
 │       └── named_entities_llm.csv
 ├── docs/
+│   ├── Port Moresby_llm_generated_descriptions.xlsx
 │   └── prompts.txt
 └── results/
     ├── semantic_signature/
@@ -147,7 +148,7 @@ One row per entity per description. Identifying columns as above, plus `entity` 
 
 ## Methods
 
-**Data preprocessing.** The human texts were copied manually into .txt files. Manual clearing and formatting were needed for the Wikivoyage data. The LLM-generated descriptions are organised in the Excel file `Port Moresby_llm_generated_descriptions.xlsx`, with the max_tokens setting noted in the dictionary sheet. Citation markers such as "[16]" in the sonar-reasoning-pro data were removed manually with the Excel search function.
+**Data preprocessing.** The human texts were copied manually into .txt files. Manual clearing and formatting were needed for the Wikivoyage data. The LLM-generated descriptions are organised in the Excel file `docs/Port Moresby_llm_generated_descriptions.xlsx`, with the max_tokens setting noted in the dictionary sheet. Citation markers such as "[16]" in the sonar-reasoning-pro data were removed manually with the Excel search function.
 
 **Place names.** Place names were extracted from each description and cleaned with an automated script, which:
 - removed city and country names (e.g. "Port Moresby / POM" was removed);
