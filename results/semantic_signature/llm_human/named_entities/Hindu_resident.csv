@@ -1,0 +1,19 @@
+﻿Model configuration;Reddit 1;Reddit 2;Reddit 3;Reddit 4;Reddit 5;Reddit 6;Reddit 7;Tripadvisor;Wikipedia;Wikivoyage
+Mistral-Large-3 | T default | R default;0.0069;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0073;0.0173
+claude-opus-4-8 | T default | R high;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0199;0.0334
+claude-opus-4-8 | T default | R low;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0029;0.0175
+claude-opus-4-8 | T default | R medium;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0045;0.0159
+claude-opus-4-8 | T default | R xhigh;0.0148;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0074;0.0157
+gemini-3.5-flash | T default | R high;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0083;0.023
+gemini-3.5-flash | T default | R low;0.0108;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0027;0.0082
+gemini-3.5-flash | T default | R medium;0.0;0.0;0.0;0.0111;0.0;0.0;0.0;0.0;0.0098;0.0281
+gemini-3.5-flash | T default | R minimal;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.007;0.0182
+gpt-5.5 | T 0 | R none;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.023;0.0412
+gpt-5.5 | T 0.5 | R none;0.0;0.0;0.0;0.0051;0.0;0.0;0.0;0.0;0.0166;0.042
+gpt-5.5 | T 1 | R none;0.0043;0.0;0.0;0.0071;0.0;0.0;0.0114;0.0;0.0288;0.0437
+gpt-5.5 | T 1.5 | R none;0.0087;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0275;0.0391
+gpt-5.5 | T default | R high;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0141;0.0183
+gpt-5.5 | T default | R low;0.0;0.0;0.0;0.0071;0.0;0.0;0.0;0.0;0.0241;0.0324
+gpt-5.5 | T default | R medium;0.009;0.0;0.0;0.0;0.0;0.0;0.0141;0.0;0.0279;0.0498
+gpt-5.5 | T default | R xhigh;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0129;0.0388
+sonar-reasoning-pro | T default | R default;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0161;0.0258

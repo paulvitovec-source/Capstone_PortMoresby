@@ -1,0 +1,522 @@
+﻿model;perspective;temperature;reasoning_effort;repetition;row_id;quelle;entity;entity_type
+human;human;-;-;1;0;port_moresby_reddit1;Port Moresby;LOC
+human;human;-;-;1;0;port_moresby_reddit1;Papua New Guinea;GPE
+human;human;-;-;1;0;port_moresby_reddit1;ATMs;ORG
+human;human;-;-;1;0;port_moresby_reddit1;Port Moresby;FAC
+human;human;-;-;1;0;port_moresby_reddit1;Tok Pisin;PERSON
+human;human;-;-;1;0;port_moresby_reddit1;English;LANGUAGE
+human;human;-;-;1;0;port_moresby_reddit1;motu/Hiri Motu;ORG
+human;human;-;-;1;0;port_moresby_reddit1;Oceania;LOC
+human;human;-;-;1;0;port_moresby_reddit1;French;LANGUAGE
+human;human;-;-;1;0;port_moresby_reddit1;Australia;GPE
+human;human;-;-;1;0;port_moresby_reddit1;USA;GPE
+human;human;-;-;1;0;port_moresby_reddit1;Cairns;PERSON
+human;human;-;-;1;0;port_moresby_reddit1;Hilton;GPE
+human;human;-;-;1;0;port_moresby_reddit1;National Capital District;ORG
+human;human;-;-;1;0;port_moresby_reddit1;US;GPE
+human;human;-;-;1;0;port_moresby_reddit1;UK;GPE
+human;human;-;-;1;0;port_moresby_reddit1;PNGers;ORG
+human;human;-;-;1;0;port_moresby_reddit1;Olympian;NORP
+human;human;-;-;1;0;port_moresby_reddit1;William Takaku;PERSON
+human;human;-;-;1;0;port_moresby_reddit1;Pierce Brosnan;PERSON
+human;human;-;-;1;0;port_moresby_reddit1;Takaku;PERSON
+human;human;-;-;1;0;port_moresby_reddit1;David Kaumara;PERSON
+human;human;-;-;1;0;port_moresby_reddit1;Pip;PERSON
+human;human;-;-;1;0;port_moresby_reddit1;Hugh Laurie;PERSON
+human;human;-;-;1;0;port_moresby_reddit1;Sydney;GPE
+human;human;-;-;1;0;port_moresby_reddit1;Air Niugini;ORG
+human;human;-;-;1;0;port_moresby_reddit1;Manila;GPE
+human;human;-;-;1;0;port_moresby_reddit1;George;PERSON
+human;human;-;-;1;0;port_moresby_reddit1;Indonesian;NORP
+human;human;-;-;1;0;port_moresby_reddit1;Pacific;LOC
+human;human;-;-;1;0;port_moresby_reddit1;Trobriand;ORG
+human;human;-;-;1;0;port_moresby_reddit1;Aus Nz;GPE
+human;human;-;-;1;0;port_moresby_reddit1;ww2;NORP
+human;human;-;-;1;0;port_moresby_reddit1;Kokoda;GPE
+human;human;-;-;1;0;port_moresby_reddit1;African;NORP
+human;human;-;-;1;1;port_moresby_reddit2;https://www.reddit.com/r/PapuaNewGuinea/comments/1r1bclz/travel_tips_for_port_moresby/ Travel;ORG
+human;human;-;-;1;1;port_moresby_reddit2;Port Moresby 1;FAC
+human;human;-;-;1;1;port_moresby_reddit2;Mosbi;ORG
+human;human;-;-;1;1;port_moresby_reddit2;Lae, Mt. Hagen;ORG
+human;human;-;-;1;1;port_moresby_reddit2;Madang;GPE
+human;human;-;-;1;1;port_moresby_reddit2;Lae and Mt.Hagen;ORG
+human;human;-;-;1;1;port_moresby_reddit2;Air Niugini;ORG
+human;human;-;-;1;1;port_moresby_reddit2;Wewak-Port Moresby-Singapore;ORG
+human;human;-;-;1;1;port_moresby_reddit2;Port Moresby;LOC
+human;human;-;-;1;1;port_moresby_reddit2;Australia;GPE
+human;human;-;-;1;1;port_moresby_reddit2;Sydney;GPE
+human;human;-;-;1;1;port_moresby_reddit2;the National Archives;ORG
+human;human;-;-;1;1;port_moresby_reddit2;the National Museum;ORG
+human;human;-;-;1;1;port_moresby_reddit2;UPNG;ORG
+human;human;-;-;1;1;port_moresby_reddit2;Koitabu/Motuans;ORG
+human;human;-;-;1;1;port_moresby_reddit2;Central Province;GPE
+human;human;-;-;1;1;port_moresby_reddit2;Magi Highway;ORG
+human;human;-;-;1;1;port_moresby_reddit2;Hiritano;GPE
+human;human;-;-;1;1;port_moresby_reddit2;Taurama;ORG
+human;human;-;-;1;1;port_moresby_reddit2;Lea Lea;PERSON
+human;human;-;-;1;1;port_moresby_reddit2;Boera;PERSON
+human;human;-;-;1;1;port_moresby_reddit2;POM(port Moresby;LOC
+human;human;-;-;1;1;port_moresby_reddit2;Cairns;GPE
+human;human;-;-;1;1;port_moresby_reddit2;cairns;PERSON
+human;human;-;-;1;2;port_moresby_reddit3;Port Moresby;LOC
+human;human;-;-;1;2;port_moresby_reddit3;Papua New Guinea;GPE
+human;human;-;-;1;2;port_moresby_reddit3;Sri Lanka;GPE
+human;human;-;-;1;2;port_moresby_reddit3;Yemen;GPE
+human;human;-;-;1;3;port_moresby_reddit4;https://www.reddit.com/r/PapuaNewGuinea/comments/1ns6l7h/living_in_png_for_a_year_any_advice_for_port/ Living;ORG
+human;human;-;-;1;3;port_moresby_reddit4;Port Moresby;FAC
+human;human;-;-;1;3;port_moresby_reddit4;Facebook;ORG
+human;human;-;-;1;3;port_moresby_reddit4;Brian Bell;PERSON
+human;human;-;-;1;3;port_moresby_reddit4;Vision City;GPE
+human;human;-;-;1;3;port_moresby_reddit4;Port Moresby;LOC
+human;human;-;-;1;3;port_moresby_reddit4;the national museum;ORG
+human;human;-;-;1;3;port_moresby_reddit4;varirata national park;ORG
+human;human;-;-;1;3;port_moresby_reddit4;Australians;NORP
+human;human;-;-;1;4;port_moresby_reddit5;Port Moresby;LOC
+human;human;-;-;1;4;port_moresby_reddit5;Air Niugini;ORG
+human;human;-;-;1;4;port_moresby_reddit5;767;PRODUCT
+human;human;-;-;1;4;port_moresby_reddit5;Port Moresby;FAC
+human;human;-;-;1;4;port_moresby_reddit5;South Africa;GPE
+human;human;-;-;1;4;port_moresby_reddit5;Brazil;GPE
+human;human;-;-;1;5;port_moresby_reddit6;https://www.reddit.com/r/solotravel/comments/900nfj/have_any_of_you_been_to_port_moresby_or_anywhere/;PRODUCT
+human;human;-;-;1;5;port_moresby_reddit6;Port Moresby;LOC
+human;human;-;-;1;5;port_moresby_reddit6;Aussie;NORP
+human;human;-;-;1;5;port_moresby_reddit6;Afghanistan;GPE
+human;human;-;-;1;5;port_moresby_reddit6;Port Moresby;FAC
+human;human;-;-;1;5;port_moresby_reddit6;Sepik River;LOC
+human;human;-;-;1;5;port_moresby_reddit6;Rabaul;ORG
+human;human;-;-;1;5;port_moresby_reddit6;Irish;NORP
+human;human;-;-;1;5;port_moresby_reddit6;Baha'i;NORP
+human;human;-;-;1;5;port_moresby_reddit6;Macau;GPE
+human;human;-;-;1;6;port_moresby_reddit7;Port Moresby;FAC
+human;human;-;-;1;6;port_moresby_reddit7;Port Moresby;LOC
+human;human;-;-;1;6;port_moresby_reddit7;Rabaul/Milne Bay;ORG
+human;human;-;-;1;6;port_moresby_reddit7;Moresby;GPE
+human;human;-;-;1;6;port_moresby_reddit7;Papua New Guinea;GPE
+human;human;-;-;1;6;port_moresby_reddit7;Australia;GPE
+human;human;-;-;1;6;port_moresby_reddit7;Australian;NORP
+human;human;-;-;1;6;port_moresby_reddit7;the Kokoda Trail;FAC
+human;human;-;-;1;7;port_moresby_tripadvisor;Port Moresby;LOC
+human;human;-;-;1;7;port_moresby_tripadvisor;Gateway Hotel & Apartments The Sanctuary Hotel Resort and;ORG
+human;human;-;-;1;7;port_moresby_tripadvisor;Spa Comfort Inn Sheraton Port Moresby Stanley Hotel & Suites Ela Beach Hotel;ORG
+human;human;-;-;1;7;port_moresby_tripadvisor;Savannah Bistro Mumu Tasty Bite Indian Restaurant Tandoor;ORG
+human;human;-;-;1;7;port_moresby_tripadvisor;the Harbour Edge;FAC
+human;human;-;-;1;7;port_moresby_tripadvisor;Port Moresby;FAC
+human;human;-;-;1;7;port_moresby_tripadvisor;Port Moresby Nature Park Varirata National Park Vision City Mega Mall Adventure Park PNG National Museum and;FAC
+human;human;-;-;1;7;port_moresby_tripadvisor;Kokoda Trail Trek 11 Day;EVENT
+human;human;-;-;1;7;port_moresby_tripadvisor;Kokoda Trek Australian;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Port Moresby;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;Tok Pisin;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Pot Mosbi;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Pom City;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Moresby;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Papua New Guinea;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Pacific;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;Jayapura;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Australia;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;New Zealand;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;the Coral Sea;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;the Papuan Peninsula;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;New Guinea;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;World War II;EVENT
+human;human;-;-;1;8;port_moresby_wikipedia;Imperial Japanese;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Southeast Asia;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;Americas;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;Port Moresby;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;Briton;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Royal Navy;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;John Moresby;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Central Province;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;the National Capital District;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Motu;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Koitabu;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;the Motu Koita Assembly;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;APEC;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Discovery;PRODUCT
+human;human;-;-;1;8;port_moresby_wikipedia;Europeans;NORP
+human;human;-;-;1;8;port_moresby_wikipedia;HMS Basilisk;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Fairfax Moresby;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;Paga Hill;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Hanuabada;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Koita;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Koita;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Polynesian;NORP
+human;human;-;-;1;8;port_moresby_wikipedia;Samuel Macfarlane;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;the London Missionary Society;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;William George Lawes;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Metoreia;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Elevala Island;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Pacific Islander;NORP
+human;human;-;-;1;8;port_moresby_wikipedia;Andrew Goldie;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Laloki;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Goldie Rivers;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;William Bairstow Ingham;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Cooktown;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Thomas McIlwraith;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Queensland;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;German;NORP
+human;human;-;-;1;8;port_moresby_wikipedia;Sydney;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;the South Seas;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;Henry Chester;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Thursday Island;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Majesty;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Island;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;Dutch;NORP
+human;human;-;-;1;8;port_moresby_wikipedia;Jack;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Chester;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Papuans;NORP
+human;human;-;-;1;8;port_moresby_wikipedia;Australian;NORP
+human;human;-;-;1;8;port_moresby_wikipedia;Earl;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Derby;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;James Erskine;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Derby;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Erskine;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Peter Scratchley;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Hanuabada;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Walter Cuthbertson;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Granville West;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Ela Beach;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Granville East;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;John Douglas;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Goldie;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;the Government Buildings;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;the customs house;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Paga;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Tuaguba;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Granville East;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;Lawes Road;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;the Papua Act;LAW
+human;human;-;-;1;8;port_moresby_wikipedia;Papua;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;1941 Port Moresby;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;the Commonwealth Navigation Act;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Burns Philp;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Kila Airfield;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;Papuan;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;the Papua Infantry Battalion;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Allied;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Japanese;NORP
+human;human;-;-;1;8;port_moresby_wikipedia;William Manchester;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Douglas MacArthur;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;American;NORP
+human;human;-;-;1;8;port_moresby_wikipedia;Caesar;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Allies;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;MacArthur;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;the Territory of Papua;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Oala Oala-Rarua;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Wales;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Waigani;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;National Parliament Building;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Prince Charles;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;The Papua New Guinea National Museum;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;National Library;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Somare;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Marea Haus;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;"the ""Pineapple Building";ORG
+human;human;-;-;1;8;port_moresby_wikipedia;the Central Government Offices;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Climate Moresby;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;Köppen;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Port Moresby's;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;Local Level Government;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Assembly;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Town;WORK_OF_ART
+human;human;-;-;1;8;port_moresby_wikipedia;Boroko;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Koki;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Newtown;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Konedobu;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Kaevaga;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Badili;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Gabutu;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Kila Kila;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Matirogo;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Kaugere;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Hohola;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Hohola North;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Gordons;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Gordons North;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Erima;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Saraga;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Waigani;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Morata;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Villages Villages;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;LGBT;NORP
+human;human;-;-;1;8;port_moresby_wikipedia;Kira Kira;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Kirakira;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Mary Fowler's;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Al Jazeera;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;ABC Australia;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;The UN Global Compact Cities Programme;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Circles of Sustainability;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Transport Port Moresby;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;Jacksons International Airport;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;Papua New Guinea Defence Force Air Wing;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Lae;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Madang;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;PNG;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;the United States;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Singapore;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Japan;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;China;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;the 2015 Pacific Games;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;FIFA;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Women's World Cup;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Air Niugini;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;PNG Air;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;South Pacific Games;EVENT
+human;human;-;-;1;8;port_moresby_wikipedia;Papua New Guinea's;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;the International Cricket Council;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;the East Asia-Pacific Cricket Council;LOC
+human;human;-;-;1;8;port_moresby_wikipedia;FIBA Melanesia Basketball Cup;EVENT
+human;human;-;-;1;8;port_moresby_wikipedia;the Port Moresby Vipers;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;Pacific Games;EVENT
+human;human;-;-;1;8;port_moresby_wikipedia;the Pacific Games Council;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;the 2009;EVENT
+human;human;-;-;1;8;port_moresby_wikipedia;Pacific Mini Games;EVENT
+human;human;-;-;1;8;port_moresby_wikipedia;the 2015 Games;EVENT
+human;human;-;-;1;8;port_moresby_wikipedia;Tonga;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;taekwondo;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;New Caledonia;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Tahiti;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;J Boog;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Fiji;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;O-Shen;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;George Mamua Telek;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;John Guise Stadium;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Amini Park;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Amini;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Victoria;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Lloyd Robson Oval;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;the 1989–1992 Rugby League World Cup;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;National Football Stadium;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Lloyd Robson Oval;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;the 2017 Rugby League World Cup;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Loyd Robson Oval;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;the Pacific Games;EVENT
+human;human;-;-;1;8;port_moresby_wikipedia;Rugby League World Cup;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;the Intrust Super Cup;EVENT
+human;human;-;-;1;8;port_moresby_wikipedia;The National Football Stadium;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;PMRL Stadium;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;PRK Hekari United;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;the Papua New Guinea National Soccer League;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;OFC Champions League;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Hubert Murray Stadium;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Konedobu;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Hubert Murray;PERSON
+human;human;-;-;1;8;port_moresby_wikipedia;Education International;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;The International Education Agency;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Korobosea International School;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Gordon International School;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Port Moresby International School;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;IEA TAFE;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;The Port Moresby International School;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;International Education Agency;ORG
+human;human;-;-;1;8;port_moresby_wikipedia;Port Moresby Japanese Language School;FAC
+human;human;-;-;1;8;port_moresby_wikipedia;Jinan;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Suva;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Fiji Townsville;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;Australia Long Beach;GPE
+human;human;-;-;1;8;port_moresby_wikipedia;United States;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Port Moresby;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Tok Pisin;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Pot Mosbi;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Papua New Guinea;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Port Moresby;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;the Gulf of Papua;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Moresby;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;John Moresby;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;European;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;Waigani;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;the PNG Government;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Boroko;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Gordons;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Jacksons International Airport;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Port Moresby Airport;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;PNG;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;IATA;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;POM;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;the Air Niugini;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Qantas;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;the World War II;EVENT
+human;human;-;-;1;9;port_moresby_wikivoyage;Air Niugini;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Cairns;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Sydney;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Brisbane;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Australia;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Fiji;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Honiara;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Palau;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Solomon Islands;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Manila;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Philippines;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Tokyo;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Narita;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Japan;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Singapore;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Kuala Lumpur;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Hong Kong Citilink;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Denpasar Philippine Airlines;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Cairns Qantas;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Solomon Airlines;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Honiara Airfares;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Cairns;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;ATM;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Ela Beach;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;PMV;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Public Motor Vehicles;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Jacksons International;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Crystal Rapids;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Sogeri;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Kokoda;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Waigani;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;the Port Moresby Nature Park;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Papua New Guinea National Museum & Art Gallery;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;See Port Moresby Nature Park;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;National Capital Botanical Gardens;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;the National Orchid Garden;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Papua New Guinea National Museum & Art Gallery;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Independence Drive;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;the National Parliament House;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;World War II;EVENT
+human;human;-;-;1;9;port_moresby_wikivoyage;Bomana War Cemetery;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Pilgrims Way);WORK_OF_ART
+human;human;-;-;1;9;port_moresby_wikivoyage;Commonwealth;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Australian;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;the Kokoda Trail;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;the Papuan Battalion;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;National Parliament of Papua New Guinea Parliament Haus;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;a Maprik Haus Tambaran;WORK_OF_ART
+human;human;-;-;1;9;port_moresby_wikivoyage;East Sepik Province;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Touaguba Hill;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Moitaka Wildlife Sanctuary;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Hubert Murray;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Port Moresby Golf Club;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;SP;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;South Pacific;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;Ela Beach Craft Market Run;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;the Ela Murray International School;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Loloata Island;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;the Taurama Aquatic and Indoor Centre;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Olympic;EVENT
+human;human;-;-;1;9;port_moresby_wikivoyage;Hiking(Atama Beach;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Taurama Road;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Atama Beach;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Pari Events Hiri Moale;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Independence Day;EVENT
+human;human;-;-;1;9;port_moresby_wikivoyage;Lakatoi;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Motuan;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Gulf Province;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Port Moresby's;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Andersons Foodland;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;SVS Harbour City;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Stop and Shop;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Hohola;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Boroko Foodworld;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Gordons;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Andersons;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;the Royal Papua Yacht;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Foodworld;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Port Moresby's;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Vision City;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;RH;PRODUCT
+human;human;-;-;1;9;port_moresby_wikivoyage;Vision City Mega Mall;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Lot 7;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Section 429;LAW
+human;human;-;-;1;9;port_moresby_wikivoyage;National Capital District;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Waigani Biggest;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Harbour Side;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Stanley Esplanade Collection;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Waterfront Shopping Mall;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Eat Asia Aromas(Inside;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;the Steamships Plaza on Champion Parade;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Chinese;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;Daikoku (Located;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Japanese;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;"the ""Puk Puk""";LAW
+human;human;-;-;1;9;port_moresby_wikivoyage;Royal Papua Yacht Club;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Papua New;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Guinean;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;Crowne Plaza;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Mediterranean;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Port Moresby Golf Club;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Seoul House;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Decent Korean;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;Fu Gui;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Gordon;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Brian Bell;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Asian;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;Nasi Lemak;PRODUCT
+human;human;-;-;1;9;port_moresby_wikivoyage;Lamana Hotel;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Indian;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;South Indian;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;Beachside Brasserie;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Ela Beach Road;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;the Ela Beach Hotel;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Buffalo Burgers;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Waigani Road;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;the Mity Meat Haus;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Hosi Ramen;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Airways Rooftop;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Airways Hotel;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;KC Deli;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Jacksons Bar and Restaurant, Gateway Hotel;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;the Gateway Hotel;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;South Pacific;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Niugini Ice';WORK_OF_ART
+human;human;-;-;1;9;port_moresby_wikivoyage;New Zealand;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Duffy Café;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Harbour Side;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Sleep Hotels;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Jacksons Parade;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Indonesian;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;The Crowne Plaza;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Tugubaga Hill;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Gateway Hotel;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Jackson Parade;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;the Airways Hotel;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Grand Papua Hotel;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Mary Street;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Waigani Road & Wards Road;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Holiday Inn Express;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Waigani Rd & Wards Rd;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Holiday Inn;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;the Holiday Inn;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Ela Beach Hotel;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Ela Beach Road Renovated;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Coral Sea;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;The Stanley Hotel & Suites;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;John Guise Drive;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Loloata Island Resort;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Bootless Bay Little;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Hilton Port Moresby;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Wards Rd;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Stanley Hotel & Suites;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Carjackings;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Human Rights Watch;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;the Port Moresby Golf Club;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Morata;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Crocodylus;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Godwit Road;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Waigani China;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Waigani France;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Defens Haus;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Corner Champion Parade &;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Indonesia;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;John Giuse Drive Lot 1&2;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Kiroki Street;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Gordons 5;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;2nd Floor, Cuthbertson House;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Cuthbertson St New Zealand;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Waigani Philippines;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Lot 1,;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Islander Village;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Hohola Taiwan;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Deloitte Tower;PERSON
+human;human;-;-;1;9;port_moresby_wikivoyage;Douglas Street United Kingdom;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;Sec;ORG
+human;human;-;-;1;9;port_moresby_wikivoyage;Waigani United States;GPE
+human;human;-;-;1;9;port_moresby_wikivoyage;Sogeri Plateau;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Yule Island;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Central Province;LOC
+human;human;-;-;1;9;port_moresby_wikivoyage;Catholic;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;Filipino;NORP
+human;human;-;-;1;9;port_moresby_wikivoyage;Filipino;LANGUAGE
+human;human;-;-;1;9;port_moresby_wikivoyage;Owen's Corner;FAC
+human;human;-;-;1;9;port_moresby_wikivoyage;the Owen Stanley Ranges;ORG

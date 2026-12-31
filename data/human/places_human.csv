@@ -1,0 +1,397 @@
+﻿row_id,quelle,entity_type,place_raw,place_clean,status,place_orig,korrektur,lat,lon,geo_status,gefunden_als
+0,port_moresby_reddit1,ORG,motu/Hiri Motu,motu/Hiri Motu,ungeprüft,motu/Hiri Motu,,,,nicht gefunden,
+0,port_moresby_reddit1,LOC,Oceania,Oceania,ungeprüft,Oceania,,,,nicht gefunden,
+0,port_moresby_reddit1,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+0,port_moresby_reddit1,GPE,USA,USA,ungeprüft,USA,,-6.3356864,143.7438873,gefunden,"Usa, Kagua District, Kagua-Erave District, Southern Highlands, Highlands Region, Papua Niugini"
+0,port_moresby_reddit1,GPE,Hilton,Hilton Port Moresby,vereinheitlicht,Hilton Port Moresby,,-9.4495050,147.1795830,gefunden (manuell),"Hilton Port Moresby Hotel & Residences, Wards Road, Hohola, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+0,port_moresby_reddit1,GPE,UK,UK,ungeprüft,UK,,-4.8719060,141.5958655,gefunden,"Uk River, Bovripmin, Telefomin District, Sandaun, Momase Region, Papua Niugini"
+0,port_moresby_reddit1,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+0,port_moresby_reddit1,ORG,PNGers,PNGers,ungeprüft,PNGers,,,,nicht gefunden,
+0,port_moresby_reddit1,GPE,Sydney,Sydney,ungeprüft,Sydney,,,,nicht gefunden,
+0,port_moresby_reddit1,ORG,Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+0,port_moresby_reddit1,GPE,Manila,Manila,ungeprüft,Manila,,,,nicht gefunden,
+0,port_moresby_reddit1,GPE,Manila,Manila,ungeprüft,Manila,,,,nicht gefunden,
+0,port_moresby_reddit1,ORG,Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+0,port_moresby_reddit1,ORG,Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+0,port_moresby_reddit1,ORG,Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+0,port_moresby_reddit1,LOC,Pacific,Pacific,ungeprüft,Pacific,,-9.4321331,147.2087303,gefunden,"Pacific Energy Aviation (PNG), Erima, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+0,port_moresby_reddit1,ORG,Trobriand,Trobriand,ungeprüft,Trobriand,,-8.6220689,151.3329423,gefunden,"Trobriand Islands, Kiriwina-Goodenough District, Milne Bay, Southern Region, Papua Niugini"
+0,port_moresby_reddit1,GPE,Aus Nz,Aus Nz,ungeprüft,Aus Nz,,,,nicht gefunden,
+0,port_moresby_reddit1,GPE,Kokoda,Kokoda,ungeprüft,Kokoda,,-9.4700371,147.1836703,gefunden,"Kokoda Avenue, Three Mile, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+0,port_moresby_reddit1,GPE,Manila,Manila,ungeprüft,Manila,,,,nicht gefunden,
+0,port_moresby_reddit1,ORG,Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+1,port_moresby_reddit2,ORG,https://www.reddit.com/r/PapuaNewGuinea/comments/1r1bclz/travel_tips_for_port_moresby/ Travel,https://www.reddit.com/r/PapuaNewGuinea/comments/1r1bclz/travel_tips_for_port_moresby/ Travel,ungeprüft,https://www.reddit.com/r/PapuaNewGuinea/comments/1r1bclz/travel_tips_for_port_moresby/ Travel,,,,nicht gefunden,
+1,port_moresby_reddit2,FAC,Port Moresby 1,Port Moresby 1,ungeprüft,Port Moresby 1,,-9.4733690,147.1511673,gefunden,"Port Moresby Cargo Port, Ela Beach, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+1,port_moresby_reddit2,ORG,Mosbi,Mosbi,ungeprüft,Mosbi,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+1,port_moresby_reddit2,ORG,"Lae, Mt. Hagen",Lae,ungeprüft,Lae,,-9.3804651,147.1558966,gefunden,"Lae Biscuits Company, Nigibata Road, Gerehu Stage 6, Port Moresby, National Capital District, Southern Region, 271, Papua Niugini"
+1,port_moresby_reddit2,ORG,"Lae, Mt. Hagen",Mt. Hagen,ungeprüft,Mt. Hagen,,-5.8587840,144.2316365,gefunden,"Mount Hagen, Mt Hagen District, Western Highlands, Highlands Region, 281, Papua Niugini"
+1,port_moresby_reddit2,GPE,Madang,Madang,ungeprüft,Madang,,-5.0000000,145.5000000,gefunden,"Madang, Momase Region, Papua Niugini"
+1,port_moresby_reddit2,ORG,Lae and Mt.Hagen,Lae,ungeprüft,Lae,,-9.3804651,147.1558966,gefunden,"Lae Biscuits Company, Nigibata Road, Gerehu Stage 6, Port Moresby, National Capital District, Southern Region, 271, Papua Niugini"
+1,port_moresby_reddit2,ORG,Lae and Mt.Hagen,Mt.Hagen,ungeprüft,Mt.Hagen,,-5.8587840,144.2316365,gefunden,"Mount Hagen, Mt Hagen District, Western Highlands, Highlands Region, 281, Papua Niugini"
+1,port_moresby_reddit2,ORG,Mosbi,Mosbi,ungeprüft,Mosbi,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+1,port_moresby_reddit2,ORG,Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+1,port_moresby_reddit2,ORG,Wewak-Port Moresby-Singapore,Wewak-Port Moresby-Singapore,ungeprüft,Wewak-Port Moresby-Singapore,,,,nicht gefunden,
+1,port_moresby_reddit2,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+1,port_moresby_reddit2,GPE,Sydney,Sydney,ungeprüft,Sydney,,,,nicht gefunden,
+1,port_moresby_reddit2,ORG,the National Archives,National Archives,ungeprüft,National Archives,,-9.4328085,147.1899489,gefunden,"PNG National Archives, Independence Drive, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+1,port_moresby_reddit2,ORG,the National Museum,National Museum and Art Gallery,vereinheitlicht,National Museum and Art Gallery,,-9.425376631,147.1904134,gefunden (manuell),Google Maps
+1,port_moresby_reddit2,ORG,UPNG,University of Papua New Guinea,vereinheitlicht,University of Papua New Guinea,,-9.4099744,147.1734397,gefunden (manuell),"University of Papua New Guinea, Waigani Campus, Third Street, Waigani, Port Moresby, National Capital District, Southern Region, 271, Papua Niugini"
+1,port_moresby_reddit2,ORG,Koitabu/Motuans,Koitabu/Motuans,ungeprüft,Koitabu/Motuans,,,,nicht gefunden,
+1,port_moresby_reddit2,GPE,Central Province,Central Province,ungeprüft,Central Province,,-9.4607731,147.1572624,gefunden,"Central Province Civil & Identity Registry, Champion Parade, Hanuabada, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+1,port_moresby_reddit2,ORG,Magi Highway,Magi Highway,ungeprüft,Magi Highway,,-9.4802471,147.2698803,gefunden,"Magi Highway, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+1,port_moresby_reddit2,GPE,Hiritano,Hiritano,ungeprüft,Hiritano,,-9.3277577,147.2202104,gefunden,"Hiritano Highway, Bisogo Settlement, Laloki, Port Moresby District, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+1,port_moresby_reddit2,ORG,Taurama,Taurama,ungeprüft,Taurama,,-9.4750716,147.1957647,gefunden,"Taurama Road, Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+1,port_moresby_reddit2,LOC,POM(port Moresby,POM(port Moresby,ungeprüft,POM(port Moresby,,-9.4402674,147.2171286,gefunden,"Jacksons International Airport, Magila Road, Saraga, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+1,port_moresby_reddit2,GPE,Cairns,Cairns,ungeprüft,Cairns,,,,nicht gefunden,
+2,port_moresby_reddit3,GPE,Sri Lanka,Sri Lanka,ungeprüft,Sri Lanka,,,,nicht gefunden,
+2,port_moresby_reddit3,GPE,Yemen,Yemen,ungeprüft,Yemen,,-4.4601723,144.0977692,gefunden,"Yamen 1, Angoram District, East Sepik, Momase Region, Papua Niugini"
+3,port_moresby_reddit4,ORG,https://www.reddit.com/r/PapuaNewGuinea/comments/1ns6l7h/living_in_png_for_a_year_any_advice_for_port/ Living,https://www.reddit.com/r/PapuaNewGuinea/comments/1ns6l7h/living_in_png_for_a_year_any_advice_for_port/ Living,ungeprüft,https://www.reddit.com/r/PapuaNewGuinea/comments/1ns6l7h/living_in_png_for_a_year_any_advice_for_port/ Living,,,,nicht gefunden,
+3,port_moresby_reddit4,GPE,Vision City,Vision City Mega Mall,vereinheitlicht,Vision City Mega Mall,,-9.4379076,147.1815069,gefunden (manuell),"Vision City Mega Mall, John Guise Drive, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+3,port_moresby_reddit4,ORG,the national museum,National Museum and Art Gallery,vereinheitlicht,National Museum and Art Gallery,,-9.425376631,147.1904134,gefunden (manuell),Google Maps
+3,port_moresby_reddit4,ORG,varirata national park,Varirata National Park,vereinheitlicht,Varirata National Park,,-9.4349142,147.3644363,gefunden (manuell),"Varirata National Park, Variarata National Park, Rouna Hotel, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+4,port_moresby_reddit5,ORG,Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+4,port_moresby_reddit5,GPE,South Africa,South Africa,ungeprüft,South Africa,,,,nicht gefunden,
+4,port_moresby_reddit5,GPE,Brazil,Brazil,ungeprüft,Brazil,,,,nicht gefunden,
+5,port_moresby_reddit6,GPE,Afghanistan,Afghanistan,ungeprüft,Afghanistan,,,,nicht gefunden,
+5,port_moresby_reddit6,LOC,Sepik River,Sepik River,ungeprüft,Sepik River,,-4.2876129,142.2513628,gefunden,"Sepik River, Momase Region, Papua Niugini"
+5,port_moresby_reddit6,ORG,Rabaul,Rabaul,ungeprüft,Rabaul,,-9.4643272,147.1869298,gefunden,"Rabaul Avenue, Three Mile, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+5,port_moresby_reddit6,GPE,Macau,Macau,ungeprüft,Macau,,,,nicht gefunden,
+6,port_moresby_reddit7,ORG,Rabaul/Milne Bay,Rabaul/Milne Bay,ungeprüft,Rabaul/Milne Bay,,,,nicht gefunden,
+6,port_moresby_reddit7,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+6,port_moresby_reddit7,FAC,the Kokoda Trail,Kokoda Trail,ungeprüft,Kokoda Trail,,-8.8789961,147.7349528,gefunden,"Kokoda Track, Kokoda, Sohe District, Oro, Southern Region, Papua Niugini"
+7,port_moresby_tripadvisor,ORG,Gateway Hotel & Apartments The Sanctuary Hotel Resort and,Gateway Hotel & Apartments The Sanctuary Hotel Resort and,ungeprüft,Gateway Hotel & Apartments The Sanctuary Hotel Resort and,,,,nicht gefunden,
+7,port_moresby_tripadvisor,ORG,Spa Comfort Inn Sheraton Port Moresby Stanley Hotel & Suites Ela Beach Hotel,Spa Comfort Inn Sheraton Port Moresby Stanley Hotel & Suites Ela Beach Hotel,ungeprüft,Spa Comfort Inn Sheraton Port Moresby Stanley Hotel & Suites Ela Beach Hotel,,,,nicht gefunden,
+7,port_moresby_tripadvisor,ORG,Savannah Bistro Mumu Tasty Bite Indian Restaurant Tandoor,Savannah Bistro Mumu Tasty Bite Indian Restaurant Tandoor,ungeprüft,Savannah Bistro Mumu Tasty Bite Indian Restaurant Tandoor,,,,nicht gefunden,
+7,port_moresby_tripadvisor,FAC,the Harbour Edge,Harbour Edge,ungeprüft,Harbour Edge,,,,nicht gefunden,
+7,port_moresby_tripadvisor,FAC,Port Moresby Nature Park Varirata National Park Vision City Mega Mall Adventure Park PNG National Museum and,Port Moresby Nature Park Varirata National Park Vision City Mega Mall Adventure Park PNG National Museum and,ungeprüft,Port Moresby Nature Park Varirata National Park Vision City Mega Mall Adventure Park PNG National Museum and,,,,nicht gefunden,
+7,port_moresby_tripadvisor,ORG,Kokoda Trek Australian,Kokoda Trek Australian,ungeprüft,Kokoda Trek Australian,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Pom City,POM City Market,ungeprüft,Pom City,umbenannt aus: Pom City,,,nicht gefunden,
+8,port_moresby_wikipedia,LOC,Pacific,Pacific,ungeprüft,Pacific,,-9.4321331,147.2087303,gefunden,"Pacific Energy Aviation (PNG), Erima, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Jayapura,Jayapura,ungeprüft,Jayapura,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,New Zealand,New Zealand,ungeprüft,New Zealand,,-9.4310372,147.1933707,gefunden,"High Commission of New Zealand, S351 L2, Magani Crescent, Erima Settlement, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,LOC,the Coral Sea,Coral Sea,ungeprüft,Coral Sea,,-5.2127351,145.8140172,gefunden,"Coastwatchers Comfort Inn Hotel, Coralita Street, Kalibobo, Madang, Madang District, Madang, Momase Region, Papua Niugini"
+8,port_moresby_wikipedia,LOC,the Papuan Peninsula,Papuan Peninsula,ungeprüft,Papuan Peninsula,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,New Guinea,New Guinea,ungeprüft,New Guinea,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Imperial Japanese,Imperial Japanese,ungeprüft,Imperial Japanese,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,LOC,Americas,Americas,ungeprüft,Americas,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Royal Navy,Royal Navy,ungeprüft,Royal Navy,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Central Province,Central Province,ungeprüft,Central Province,,-9.4607731,147.1572624,gefunden,"Central Province Civil & Identity Registry, Champion Parade, Hanuabada, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,ORG,the Motu Koita Assembly,Motu Koita Assembly,ungeprüft,Motu Koita Assembly,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,APEC,APEC Haus,vereinheitlicht,APEC Haus,,-9.482955406,147.150613,gefunden (manuell),Google Maps
+8,port_moresby_wikipedia,ORG,HMS Basilisk,HMS Basilisk,ungeprüft,HMS Basilisk,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,New Guinea,New Guinea,ungeprüft,New Guinea,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,LOC,Fairfax Moresby,Fairfax Moresby,ungeprüft,Fairfax Moresby,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Paga Hill,Paga Hill,ungeprüft,Paga Hill,,-9.4849217,147.1437616,gefunden,"Paga Hill Ring Road, Ela Beach, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Hanuabada,Hanuabada,ungeprüft,Hanuabada,,-9.4562390,147.1541859,gefunden (manuell),"Hanuabada, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Koita,Koita,ungeprüft,Koita,,-9.3047551,147.0012549,gefunden,"Papa Koita Cowboys Rugby Field, Papa, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Metoreia,Metoreia,ungeprüft,Metoreia,,-9.4521260,147.1527322,gefunden,"Poreporena Metoreia Market, Champion Parade, Hanuabada, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Elevala Island,Elevala Island,ungeprüft,Elevala Island,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,New Guinea,New Guinea,ungeprüft,New Guinea,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Laloki,Laloki,ungeprüft,Laloki,,-9.3838296,147.2270303,gefunden,"Laloki Settlement, 8 Mile, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Goldie Rivers,Goldie Rivers,ungeprüft,Goldie Rivers,,-9.3542245,147.2802393,gefunden,"Goldie River, Osebawi, Port Moresby District, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Cooktown,Cooktown,ungeprüft,Cooktown,,-10.6895126,152.8074776,gefunden,"Cooktown, Samarai-Murua District, Milne Bay, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Queensland,Queensland,ungeprüft,Queensland,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Sydney,Sydney,ungeprüft,Sydney,,,,nicht gefunden,
+8,port_moresby_wikipedia,LOC,the South Seas,South Seas,ungeprüft,South Seas,,-3.5718289,143.6422909,gefunden,"South Seas Tuna, Boram Road, Wewak Hill, Wewak, Wewak District, East Sepik, Momase Region, 531, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Thursday Island,Thursday Island,ungeprüft,Thursday Island,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,New Guinea,New Guinea,ungeprüft,New Guinea,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Majesty,Majesty,ungeprüft,Majesty,,,,nicht gefunden,
+8,port_moresby_wikipedia,LOC,Island,Island,ungeprüft,Island,,-9.4805245,147.1161268,gefunden,"Gemo Island, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Derby,Derby,ungeprüft,Derby,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,New Guinea,New Guinea,ungeprüft,New Guinea,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,New Guinea,New Guinea,ungeprüft,New Guinea,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Hanuabada,Hanuabada,ungeprüft,Hanuabada,,-9.4562390,147.1541859,gefunden (manuell),"Hanuabada, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Granville West,Granville West,ungeprüft,Granville West,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Ela Beach,Ela Beach,ungeprüft,Ela Beach,,-9.4781564,147.1568260,gefunden (manuell),"Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Granville East,Granville East,ungeprüft,Granville East,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Granville West,Granville West,ungeprüft,Granville West,,,,nicht gefunden,
+8,port_moresby_wikipedia,FAC,the Government Buildings,Government Buildings,ungeprüft,Government Buildings,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,the customs house,customs house,ungeprüft,customs house,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Paga,Paga,ungeprüft,Paga,,-9.4834216,147.1433099,gefunden,"Paga Hills Paradise, Ela Beach, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Tuaguba,Tuaguba,ungeprüft,Tuaguba,,,,nicht gefunden,
+8,port_moresby_wikipedia,LOC,Granville East,Granville East,ungeprüft,Granville East,,,,nicht gefunden,
+8,port_moresby_wikipedia,FAC,Lawes Road,Lawes Road,ungeprüft,Lawes Road,,-9.4671229,147.1581747,gefunden,"Lawes Road, Konedobu, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,FAC,1941 Port Moresby,1941 Port Moresby,ungeprüft,1941 Port Moresby,,-9.4733690,147.1511673,gefunden,"Port Moresby Cargo Port, Ela Beach, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Thursday Island,Thursday Island,ungeprüft,Thursday Island,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,the Commonwealth Navigation Act,Commonwealth Navigation Act,ungeprüft,Commonwealth Navigation Act,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Sydney,Sydney,ungeprüft,Sydney,,,,nicht gefunden,
+8,port_moresby_wikipedia,FAC,Kila Airfield,Kila Airfield,ungeprüft,Kila Airfield,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Sydney,Sydney,ungeprüft,Sydney,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,the Papua Infantry Battalion,Papua Infantry Battalion,ungeprüft,Papua Infantry Battalion,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Allied,Allied,ungeprüft,Allied,,-9.4556914,147.2116599,gefunden,"Poly Allied Products, Saraga, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Allied,Allied,ungeprüft,Allied,,-9.4556914,147.2116599,gefunden,"Poly Allied Products, Saraga, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Allied,Allied,ungeprüft,Allied,,-9.4556914,147.2116599,gefunden,"Poly Allied Products, Saraga, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Allies,Allies,ungeprüft,Allies,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,the Territory of Papua,Territory of Papua,ungeprüft,Territory of Papua,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,New Guinea,New Guinea,ungeprüft,New Guinea,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,New Guinea,New Guinea,ungeprüft,New Guinea,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Wales,Wales,ungeprüft,Wales,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,New Guinea,New Guinea,ungeprüft,New Guinea,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Waigani,Waigani,ungeprüft,Waigani,,-9.4171055,147.1807853,gefunden,"Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,ORG,National Parliament Building,National Parliament House,ungeprüft,National Parliament Building,umbenannt aus: National Parliament Building,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,The Papua New Guinea National Museum,Papua New Guinea National Museum,ungeprüft,Papua New Guinea National Museum,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,National Library,National Library and Archives,vereinheitlicht,National Library and Archives,,-9.432342688,147.1910411,gefunden (manuell),Google Maps
+8,port_moresby_wikipedia,GPE,Waigani,Waigani,ungeprüft,Waigani,,-9.4171055,147.1807853,gefunden,"Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Somare,Somare,ungeprüft,Somare,,-9.4255712,147.1860618,gefunden,"Somare Circuit, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Waigani,Waigani,ungeprüft,Waigani,,-9.4171055,147.1807853,gefunden,"Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,ORG,"the ""Pineapple Building",Pineapple Building,ungeprüft,Pineapple Building,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,the Central Government Offices,Central Government Offices,ungeprüft,Central Government Offices,,,,nicht gefunden,
+8,port_moresby_wikipedia,LOC,Climate Moresby,Climate Moresby,ungeprüft,Climate Moresby,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,New Guinea,New Guinea,ungeprüft,New Guinea,,-9.4099744,147.1734397,gefunden,"University of Papua New Guinea, Waigani Campus, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Local Level Government,Local Level Government,ungeprüft,Local Level Government,,-6.0749105,145.3953861,gefunden,"Goroka Urban Local Level Government, McWilliam Street, Minogere Police Barracks, Gepakuka, Goroka, Goroka District, Eastern Highlands, Highlands Region, Papua Niugini"
+8,port_moresby_wikipedia,ORG,the Motu Koita Assembly,Motu Koita Assembly,ungeprüft,Motu Koita Assembly,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Assembly,Assembly,ungeprüft,Assembly,,-2.5820476,150.7921370,gefunden,"New Ireland Legislative Assembly, Ungan Road, Pawa Haus, Kavieng, Kavieng District, New Ireland, Islands Region, Papua Niugini"
+8,port_moresby_wikipedia,ORG,the Motu Koita Assembly,Motu Koita Assembly,ungeprüft,Motu Koita Assembly,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Boroko,Boroko,ungeprüft,Boroko,,-9.4701132,147.1992404,gefunden,"Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Koki,Koki,ungeprüft,Koki,,-9.4784566,147.1696870,gefunden,"Koki, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Newtown,Newtown,ungeprüft,Newtown,,-9.4748776,147.1647980,gefunden,"Newtown, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Konedobu,Konedobu,ungeprüft,Konedobu,,-9.4702290,147.1591604,gefunden,"Konedobu, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Kaevaga,Kaevaga,ungeprüft,Kaevaga,,-9.4581799,147.1570587,gefunden,"Kaevaga, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Badili,Badili,ungeprüft,Badili,,-9.4742603,147.1749054,gefunden,"Badili, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Gabutu,Gabutu,ungeprüft,Gabutu,,-9.4891210,147.1779517,gefunden,"Gabutu, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Kaugere,Kaugere,ungeprüft,Kaugere,,-9.4798510,147.1872729,gefunden,"Kaugere, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Hohola,Hohola,ungeprüft,Hohola,,-9.4532694,147.1754246,gefunden,"Hohola, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Hohola North,Hohola North,ungeprüft,Hohola North,,-9.4446483,147.1733776,gefunden,"Hohola North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Boroko,Boroko,ungeprüft,Boroko,,-9.4701132,147.1992404,gefunden,"Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Gordons,Gordons,ungeprüft,Gordons,,-9.4496331,147.1908118,gefunden,"Gordons, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Gordons North,Gordons North,ungeprüft,Gordons North,,-9.4356656,147.1885370,gefunden,"Embassy of Japan in Papua New Guinea, Godwit Road, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Saraga,Saraga,ungeprüft,Saraga,,-9.4536913,147.2100439,gefunden,"Saraga, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Morata,Morata,ungeprüft,Morata,,-9.4060754,147.1883765,gefunden (manuell),"Morata, Port Moresby, National Capital District, Southern Region, 271, Papua Niugini"
+8,port_moresby_wikipedia,LOC,Villages Villages,Villages Villages,ungeprüft,Villages Villages,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Hanuabada,Hanuabada,ungeprüft,Hanuabada,,-9.4562390,147.1541859,gefunden (manuell),"Hanuabada, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Al Jazeera,Al Jazeera,ungeprüft,Al Jazeera,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,ABC Australia,ABC Australia,ungeprüft,ABC Australia,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,The UN Global Compact Cities Programme,UN Global Compact Cities Programme,ungeprüft,UN Global Compact Cities Programme,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Circles of Sustainability,Circles of Sustainability,ungeprüft,Circles of Sustainability,,,,nicht gefunden,
+8,port_moresby_wikipedia,FAC,Transport Port Moresby,Transport Port Moresby,ungeprüft,Transport Port Moresby,,-9.4485191,147.0836587,gefunden,"Pagini Transport, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,FAC,Jacksons International Airport,Jacksons International Airport,unverändert,Jacksons International Airport,,-9.4402674,147.2171286,gefunden (manuell),"Jacksons International Airport, Magila Road, Saraga, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Papua New Guinea Defence Force Air Wing,Papua New Guinea Defence Force Air Wing,ungeprüft,Papua New Guinea Defence Force Air Wing,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Lae,Lae,ungeprüft,Lae,,-9.3804651,147.1558966,gefunden,"Lae Biscuits Company, Nigibata Road, Gerehu Stage 6, Port Moresby, National Capital District, Southern Region, 271, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Madang,Madang,ungeprüft,Madang,,-5.0000000,145.5000000,gefunden,"Madang, Momase Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,the United States,United States,ungeprüft,United States,,-9.4628076,147.1562661,gefunden,"Embassy of the United States of America, Champion Parade, Kaevaga, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Singapore,Singapore,ungeprüft,Singapore,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Japan,Japan,ungeprüft,Japan,,-9.4784427,147.1472378,gefunden,"Embassy of Japan in Papua New Guinea, Cuthbertson House, Cuthbertson Street, Ela Beach, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,China,China,ungeprüft,China,,-10.5692004,150.6982951,gefunden,"China Strait, Leilei, Milne Bay, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,ORG,APEC,APEC Haus,vereinheitlicht,APEC Haus,,-9.482955406,147.150613,gefunden (manuell),Google Maps
+8,port_moresby_wikipedia,ORG,the 2015 Pacific Games,2015 Pacific Games,ungeprüft,2015 Pacific Games,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,FIFA,FIFA,ungeprüft,FIFA,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Women's World Cup,Women World Cup,ungeprüft,Women World Cup,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,ORG,PNG Air,PNG Air,ungeprüft,PNG Air,,-9.4379168,147.1818689,gefunden,"PNG Air, John Guise Drive, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,FAC,Jacksons International Airport,Jacksons International Airport,unverändert,Jacksons International Airport,,-9.4402674,147.2171286,gefunden (manuell),"Jacksons International Airport, Magila Road, Saraga, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Lae,Lae,ungeprüft,Lae,,-9.3804651,147.1558966,gefunden,"Lae Biscuits Company, Nigibata Road, Gerehu Stage 6, Port Moresby, National Capital District, Southern Region, 271, Papua Niugini"
+8,port_moresby_wikipedia,ORG,the International Cricket Council,International Cricket Council,ungeprüft,International Cricket Council,,,,nicht gefunden,
+8,port_moresby_wikipedia,LOC,the East Asia-Pacific Cricket Council,East Asia-Pacific Cricket Council,ungeprüft,East Asia-Pacific Cricket Council,,,,nicht gefunden,
+8,port_moresby_wikipedia,FAC,the Port Moresby Vipers,Port Moresby Vipers,ungeprüft,Port Moresby Vipers,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,the Pacific Games Council,Pacific Games Council,ungeprüft,Pacific Games Council,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Tonga,Tonga,ungeprüft,Tonga,,-5.6995497,143.9274328,gefunden,"Tonga Valley track, Unda, Wapenamanda District, Enga, Highlands Region, Papua Niugini"
+8,port_moresby_wikipedia,ORG,The 2015 Pacific Games,2015 Pacific Games,ungeprüft,2015 Pacific Games,,,,nicht gefunden,
+8,port_moresby_wikipedia,LOC,Pacific,Pacific,ungeprüft,Pacific,,-9.4321331,147.2087303,gefunden,"Pacific Energy Aviation (PNG), Erima, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,taekwondo,taekwondo,ungeprüft,taekwondo,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,New Caledonia,New Caledonia,ungeprüft,New Caledonia,,-6.3364049,145.8829558,gefunden,"J2a New Caledonia, Philippines Road, Ukarumpa, Kainantu District, Kainanatu District, Eastern Highlands, Highlands Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Tahiti,Tahiti,ungeprüft,Tahiti,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Fiji,Fiji,ungeprüft,Fiji,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,O-Shen,O-Shen,ungeprüft,O-Shen,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Japan,Japan,ungeprüft,Japan,,-9.4784427,147.1472378,gefunden,"Embassy of Japan in Papua New Guinea, Cuthbertson House, Cuthbertson Street, Ela Beach, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,ORG,the 1989–1992 Rugby League World Cup,1989–1992 Rugby League World Cup,ungeprüft,1989–1992 Rugby League World Cup,,,,nicht gefunden,
+8,port_moresby_wikipedia,FAC,the Port Moresby Vipers,Port Moresby Vipers,ungeprüft,Port Moresby Vipers,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,National Football Stadium,Santos National Football Stadium,vereinheitlicht,Santos National Football Stadium,,-9.4692940,147.1984403,gefunden (manuell),"Santos National Football Stadium, Kevau Place, Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,ORG,National Football Stadium,Santos National Football Stadium,vereinheitlicht,Santos National Football Stadium,,-9.4692940,147.1984403,gefunden (manuell),"Santos National Football Stadium, Kevau Place, Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Lloyd Robson Oval,Lloyd Robson Oval,ungeprüft,Lloyd Robson Oval,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,the 2017 Rugby League World Cup,2017 Rugby League World Cup,ungeprüft,2017 Rugby League World Cup,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Rugby League World Cup,Rugby League World Cup,ungeprüft,Rugby League World Cup,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,The National Football Stadium,Santos National Football Stadium,vereinheitlicht,Santos National Football Stadium,,-9.4692940,147.1984403,gefunden (manuell),"Santos National Football Stadium, Kevau Place, Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,FAC,PMRL Stadium,PMRL Stadium,ungeprüft,PMRL Stadium,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,PRK Hekari United,PRK Hekari United,ungeprüft,PRK Hekari United,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,the Papua New Guinea National Soccer League,Papua New Guinea National Soccer League,ungeprüft,Papua New Guinea National Soccer League,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,OFC Champions League,OFC Champions League,ungeprüft,OFC Champions League,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Education International,Education International,ungeprüft,Education International,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,The International Education Agency,International Education Agency,ungeprüft,International Education Agency,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Korobosea International School,Korobosea International School,ungeprüft,Korobosea International School,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,Gordon International School,Gordon International School,ungeprüft,Gordon International School,,-9.4451355,147.1978893,gefunden,"Gordon International School, Henao Drive, Erima, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+8,port_moresby_wikipedia,ORG,Port Moresby International School,Port Moresby International School,ungeprüft,Port Moresby International School,,-9.4690500,147.2086038,gefunden,"Port Moresby International High School, Bava Street, Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,ORG,IEA TAFE,IEA TAFE,ungeprüft,IEA TAFE,,,,nicht gefunden,
+8,port_moresby_wikipedia,ORG,The Port Moresby International School,Port Moresby International School,ungeprüft,Port Moresby International School,,-9.4690500,147.2086038,gefunden,"Port Moresby International High School, Bava Street, Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+8,port_moresby_wikipedia,ORG,International Education Agency,International Education Agency,ungeprüft,International Education Agency,,,,nicht gefunden,
+8,port_moresby_wikipedia,FAC,Port Moresby Japanese Language School,Port Moresby Japanese Language School,ungeprüft,Port Moresby Japanese Language School,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Jinan,Jinan,ungeprüft,Jinan,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,China,China,ungeprüft,China,,-10.5692004,150.6982951,gefunden,"China Strait, Leilei, Milne Bay, Southern Region, Papua Niugini"
+8,port_moresby_wikipedia,GPE,Suva,Suva,ungeprüft,Suva,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Fiji Townsville,Fiji Townsville,ungeprüft,Fiji Townsville,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,Australia Long Beach,Australia Long Beach,ungeprüft,Australia Long Beach,,,,nicht gefunden,
+8,port_moresby_wikipedia,GPE,United States,United States,ungeprüft,United States,,-9.4628076,147.1562661,gefunden,"Embassy of the United States of America, Champion Parade, Kaevaga, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,the Gulf of Papua,Gulf of Papua,ungeprüft,Gulf of Papua,,-9.0000000,145.0000000,gefunden (manuell),Gulf of Papua
+9,port_moresby_wikivoyage,ORG,the PNG Government,PNG Government,ungeprüft,PNG Government,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Boroko,Boroko,ungeprüft,Boroko,,-9.4701132,147.1992404,gefunden,"Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Gordons,Gordons,ungeprüft,Gordons,,-9.4496331,147.1908118,gefunden,"Gordons, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Jacksons International Airport,Jacksons International Airport,unverändert,Jacksons International Airport,,-9.4402674,147.2171286,gefunden (manuell),"Jacksons International Airport, Magila Road, Saraga, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Port Moresby Airport,Port Moresby Airport,ungeprüft,Port Moresby Airport,,-9.5128007,147.0505022,gefunden,"Port Moresby Daugo Island Airport, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Jacksons International Airport,Jacksons International Airport,unverändert,Jacksons International Airport,,-9.4402674,147.2171286,gefunden (manuell),"Jacksons International Airport, Magila Road, Saraga, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,IATA,IATA,ungeprüft,IATA,,-9.1765190,149.2560161,gefunden,"Bei-iata, Simumu, Ijivitari District, Oro, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,POM,POM,ungeprüft,POM,,-9.4402674,147.2171286,gefunden,"Jacksons International Airport, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 135, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,the Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Qantas,Qantas,ungeprüft,Qantas,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Cairns,Cairns,ungeprüft,Cairns,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Sydney,Sydney,ungeprüft,Sydney,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Brisbane,Brisbane,ungeprüft,Brisbane,,-5.8377674,144.3275106,gefunden,"Brisbane market, Highlands Highway, Panga Coffee Factory, Komun Plantation, Anglimp-South Waghi District, Jiwaka, Highlands Region, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Fiji,Fiji,ungeprüft,Fiji,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Honiara,Honiara,ungeprüft,Honiara,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Palau,Palau,ungeprüft,Palau,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Solomon Islands,Solomon Islands,ungeprüft,Solomon Islands,,-9.4341169,147.1924001,gefunden,"Solomon Islands High Commission, Kiroki Street, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Manila,Manila,ungeprüft,Manila,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Philippines,Philippines,ungeprüft,Philippines,,-9.4474683,147.1808315,gefunden,"Philippine Embassy, Acacia Street, Hohola North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Tokyo,Tokyo,ungeprüft,Tokyo,,-5.7968777,142.8381612,gefunden,"Tokyo, Hayapuga Rural LLG, Tari-Pori District, Hela, Highlands Region, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Narita,Narita,ungeprüft,Narita,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Japan,Japan,ungeprüft,Japan,,-9.4784427,147.1472378,gefunden,"Embassy of Japan in Papua New Guinea, Cuthbertson House, Cuthbertson Street, Ela Beach, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Singapore,Singapore,ungeprüft,Singapore,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Kuala Lumpur,Kuala Lumpur,ungeprüft,Kuala Lumpur,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Hong Kong Citilink,Hong Kong Citilink,ungeprüft,Hong Kong Citilink,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Denpasar Philippine Airlines,Denpasar Philippine Airlines,ungeprüft,Denpasar Philippine Airlines,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Manila,Manila,ungeprüft,Manila,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Cairns Qantas,Cairns Qantas,ungeprüft,Cairns Qantas,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Brisbane,Brisbane,ungeprüft,Brisbane,,-5.8377674,144.3275106,gefunden,"Brisbane market, Highlands Highway, Panga Coffee Factory, Komun Plantation, Anglimp-South Waghi District, Jiwaka, Highlands Region, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Solomon Airlines,Solomon Airlines,ungeprüft,Solomon Airlines,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Brisbane,Brisbane,ungeprüft,Brisbane,,-5.8377674,144.3275106,gefunden,"Brisbane market, Highlands Highway, Panga Coffee Factory, Komun Plantation, Anglimp-South Waghi District, Jiwaka, Highlands Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Air Niugini,Air Niugini,ungeprüft,Air Niugini,,-9.4461010,147.2122524,gefunden,"Air Niugini, Morea-Tobo Road, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Ela Beach,Ela Beach,ungeprüft,Ela Beach,,-9.4781564,147.1568260,gefunden (manuell),"Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Jacksons International,Jacksons International,ungeprüft,Jacksons International,,-9.4402674,147.2171286,gefunden,"Jacksons International Airport, Magila Road, Saraga, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,Crystal Rapids,Crystal Rapids,ungeprüft,Crystal Rapids,,-9.4309697,147.4271402,gefunden,"Crystal Rapids, Bereadabu, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Sogeri,Sogeri,ungeprüft,Sogeri,,-9.4176101,147.4260564,gefunden,"Sogeri, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Kokoda,Kokoda,ungeprüft,Kokoda,,-9.4700371,147.1836703,gefunden,"Kokoda Avenue, Three Mile, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Waigani,Waigani,ungeprüft,Waigani,,-9.4171055,147.1807853,gefunden,"Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Ela Beach,Ela Beach,ungeprüft,Ela Beach,,-9.4781564,147.1568260,gefunden (manuell),"Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,the Port Moresby Nature Park,Port Moresby Nature Park,unverändert,Port Moresby Nature Park,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Papua New Guinea National Museum & Art Gallery,Papua New Guinea National Museum & Art Gallery,ungeprüft,Papua New Guinea National Museum & Art Gallery,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,See Port Moresby Nature Park,See Port Moresby Nature Park,ungeprüft,See Port Moresby Nature Park,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,National Capital Botanical Gardens,National Botanical Gardens,ungeprüft,National Capital Botanical Gardens,umbenannt aus: National Capital Botanical Gardens,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,the National Orchid Garden,National Orchid Garden,ungeprüft,National Orchid Garden,,-9.3933360,147.2769257,gefunden,"National Orchid Garden, Sogeri Road, Tanubada, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Papua New Guinea National Museum & Art Gallery,Papua New Guinea National Museum & Art Gallery,ungeprüft,Papua New Guinea National Museum & Art Gallery,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,Independence Drive,Independence Drive,ungeprüft,Independence Drive,,-9.4318217,147.1893874,gefunden,"Independence Drive, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,the National Parliament House,National Parliament House,unverändert,National Parliament House,,-9.427892312,147.1921494,gefunden (manuell),Google Maps
+9,port_moresby_wikivoyage,FAC,Bomana War Cemetery,Bomana War Cemetery,ungeprüft,Bomana War Cemetery,,-9.3963879,147.2524158,gefunden,"Port Moresby (Bomana) War Cemetery, Bomana, 9-Mile, National Capital District, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Commonwealth,Commonwealth,ungeprüft,Commonwealth,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,the Kokoda Trail,Kokoda Trail,ungeprüft,Kokoda Trail,,-8.8789961,147.7349528,gefunden,"Kokoda Track, Kokoda, Sohe District, Oro, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,the Papuan Battalion,Papuan Battalion,ungeprüft,Papuan Battalion,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,National Parliament of Papua New Guinea Parliament Haus,National Parliament of Papua New Guinea Parliament Haus,ungeprüft,National Parliament of Papua New Guinea Parliament Haus,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,East Sepik Province,East Sepik Province,ungeprüft,East Sepik Province,,-4.3555410,143.2325162,gefunden,"East Sepik, Momase Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Touaguba Hill,Touaguba Hill,ungeprüft,Touaguba Hill,,-9.4741066,147.1571231,gefunden,"Touaguba Hill, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,Moitaka Wildlife Sanctuary,Moitaka Wildlife Sanctuary,ungeprüft,Moitaka Wildlife Sanctuary,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,Port Moresby Golf Club,Port Moresby Golf Club,ungeprüft,Port Moresby Golf Club,,-9.4247408,147.1937693,gefunden (manuell),"Royal Port Moresby Golf Club, Magani Crescent, Erima Settlement, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Ela Beach Craft Market Run,Ela Beach Craft Market Run,ungeprüft,Ela Beach Craft Market Run,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,the Ela Murray International School,Ela Murray International School,ungeprüft,Ela Murray International School,,-9.4540153,147.1964487,gefunden,"Ela Murray International Primary School, Gabaka Street, Five Mile, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,Loloata Island,Loloata Island Resort,vereinheitlicht,Loloata Island Resort,,-9.5361736,147.2903425,gefunden (manuell),"Loloata Island Resort, Magi Highway, Tahira, Jason Farm, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,the Taurama Aquatic and Indoor Centre,Taurama Aquatic and Indoor Centre,unverändert,Taurama Aquatic and Indoor Centre,,-9.4723598,147.1903011,gefunden,"Taurama Aquatic and Indoor Centre, Taurama Road, Three Mile, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Hiking(Atama Beach,Hiking(Atama Beach,ungeprüft,Hiking(Atama Beach,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,Taurama Road,Taurama Road,ungeprüft,Taurama Road,,-9.4749825,147.1957617,gefunden,"Taurama Road, Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Atama Beach,Atama Beach,ungeprüft,Atama Beach,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Pari Events Hiri Moale,Pari Events Hiri Moale,ungeprüft,Pari Events Hiri Moale,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Lakatoi,Lakatoi,ungeprüft,Lakatoi,,-9.4725797,147.2060254,gefunden,"Lakatoi Place, Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Gulf Province,Gulf Province,ungeprüft,Gulf Province,,-7.5556411,144.8850036,gefunden,"Gulf, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Ela Beach,Ela Beach,ungeprüft,Ela Beach,,-9.4781564,147.1568260,gefunden (manuell),"Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,SVS Harbour City,SVS Harbour City,ungeprüft,SVS Harbour City,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Stop and Shop,Stop,ungeprüft,Stop,,-9.4653808,147.2180668,gefunden,"1 Stop Hypermart, Magi Highway, Saraga, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Stop and Shop,Shop,ungeprüft,Shop,,-9.4096879,147.1650508,gefunden,"Coffee Shop, Waigani Drive, Waigani, Port Moresby, National Capital District, Southern Region, 271, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Hohola,Hohola,ungeprüft,Hohola,,-9.4532694,147.1754246,gefunden,"Hohola, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Boroko,Boroko,ungeprüft,Boroko,,-9.4701132,147.1992404,gefunden,"Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,the Royal Papua Yacht,Royal Papua Yacht,ungeprüft,Royal Papua Yacht,,-9.4647211,147.1515119,gefunden,"Puma Energy Royal Papua New Guinea Yacht Club, Nese, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Foodworld,Waterfront Foodworld,vereinheitlicht,Waterfront Foodworld,,-9.4678567,147.1528424,gefunden (manuell),"Waterfront Foodworld, Poreporena Freeway, Konedobu, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Boroko,Boroko,ungeprüft,Boroko,,-9.4701132,147.1992404,gefunden,"Boroko, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Gordons,Gordons,ungeprüft,Gordons,,-9.4496331,147.1908118,gefunden,"Gordons, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Vision City,Vision City Mega Mall,vereinheitlicht,Vision City Mega Mall,,-9.4379076,147.1815069,gefunden (manuell),"Vision City Mega Mall, John Guise Drive, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Waigani,Waigani,ungeprüft,Waigani,,-9.4171055,147.1807853,gefunden,"Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Vision City Mega Mall,Vision City Mega Mall,unverändert,Vision City Mega Mall,,-9.4379076,147.1815069,gefunden (manuell),"Vision City Mega Mall, John Guise Drive, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Lot 7,Lot 7,ungeprüft,Lot 7,,-9.4743301,147.1599504,gefunden,"Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Waigani Biggest,Waigani Biggest,ungeprüft,Waigani Biggest,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Harbour Side,Harbour Side,ungeprüft,Harbour Side,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,Stanley Esplanade Collection,Stanley Esplanade Collection,ungeprüft,Stanley Esplanade Collection,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,Waterfront Shopping Mall,Waterfront Shopping Mall,ungeprüft,Waterfront Shopping Mall,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Eat Asia Aromas(Inside,Eat Asia Aromas(Inside,ungeprüft,Eat Asia Aromas(Inside,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,the Steamships Plaza on Champion Parade,Steamships Plaza on Champion Parade,ungeprüft,Steamships Plaza on Champion Parade,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Daikoku (Located,Daikoku (Located,ungeprüft,Daikoku (Located,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Royal Papua Yacht Club,Royal Papua Yacht Club,unverändert,Royal Papua Yacht Club,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,Crowne Plaza,Crowne Plaza,ungeprüft,Crowne Plaza,,-9.4786629,147.1511019,gefunden,"Crowne Plaza Hotel, Douglas Street, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Port Moresby Golf Club,Port Moresby Golf Club,ungeprüft,Port Moresby Golf Club,,-9.4247408,147.1937693,gefunden (manuell),"Royal Port Moresby Golf Club, Magani Crescent, Erima Settlement, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Seoul House,Seoul House,ungeprüft,Seoul House,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Lamana Hotel,Lamana Hotel,ungeprüft,Lamana Hotel,,-9.4426252,147.1795307,gefunden,"Lamana Hotel, Waigani Drive, Gordons, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,Ela Beach Road,Ela Beach Road,ungeprüft,Ela Beach Road,,-9.4789596,147.1585208,gefunden,"Ela Beach Road, Ela Beach, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,the Ela Beach Hotel,Ela Beach Hotel,ungeprüft,Ela Beach Hotel,,-9.4793814,147.1546807,gefunden,"Ela Beach Hotel, Tr Moe Beach Road, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Buffalo Burgers,Buffalo Burgers,ungeprüft,Buffalo Burgers,,-9.4431784,147.1825074,gefunden,"Buffalo Burgers, Waigani Drive, Hohola North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Waigani Road,Waigani Road,ungeprüft,Waigani Road,,-9.4476359,147.1826550,gefunden,"Ela Motors Waigani, Wards Road, Hohola, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,the Mity Meat Haus,Mity Meat Haus,ungeprüft,Mity Meat Haus,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Hosi Ramen,Hosi Ramen,ungeprüft,Hosi Ramen,,-9.4378034,147.1820426,gefunden,"Hosi Ramen, John Guise Drive, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Vision City Mega Mall,Vision City Mega Mall,unverändert,Vision City Mega Mall,,-9.4379076,147.1815069,gefunden (manuell),"Vision City Mega Mall, John Guise Drive, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Airways Rooftop,Airways Rooftop,ungeprüft,Airways Rooftop,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Airways Hotel,Airways Hotel,unverändert,Airways Hotel,,-9.4497684,147.2160191,gefunden (manuell),"Airways Hotel, Jacksons Parade, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,KC Deli,KC Deli,ungeprüft,KC Deli,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,"Jacksons Bar and Restaurant, Gateway Hotel",Jacksons Bar,ungeprüft,Jacksons Bar,,-9.4479545,147.2143751,gefunden,"Jacksons Bar-Restaurant, Jacksons Parade, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,"Jacksons Bar and Restaurant, Gateway Hotel",Restaurant,ungeprüft,Restaurant,,-9.4768002,147.1520477,gefunden,"Port Terrace Restaurant, McGregor Street, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,"Jacksons Bar and Restaurant, Gateway Hotel",Gateway Hotel,ungeprüft,Gateway Hotel,,-9.4473940,147.2136370,gefunden,"Gateway Hotel, Jacksons Parade, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,the Gateway Hotel,Gateway Hotel,ungeprüft,Gateway Hotel,,-9.4473940,147.2136370,gefunden,"Gateway Hotel, Jacksons Parade, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,South Pacific,South Pacific,ungeprüft,South Pacific,,-9.4500378,147.1946587,gefunden,"South Pacific Brewery, Varahe Road, Gordons, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,New Zealand,New Zealand,ungeprüft,New Zealand,,-9.4310372,147.1933707,gefunden,"High Commission of New Zealand, S351 L2, Magani Crescent, Erima Settlement, Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,Harbour Side,Harbour Side,ungeprüft,Harbour Side,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Sleep Hotels,Sleep Hotels,ungeprüft,Sleep Hotels,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Airways Hotel,Airways Hotel,unverändert,Airways Hotel,,-9.4497684,147.2160191,gefunden (manuell),"Airways Hotel, Jacksons Parade, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,The Crowne Plaza,Crowne Plaza,ungeprüft,Crowne Plaza,,-9.4786629,147.1511019,gefunden,"Crowne Plaza Hotel, Douglas Street, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Tugubaga Hill,Tugubaga Hill,ungeprüft,Tugubaga Hill,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,Gateway Hotel,Gateway Hotel,ungeprüft,Gateway Hotel,,-9.4473940,147.2136370,gefunden,"Gateway Hotel, Jacksons Parade, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Jackson Parade,Jackson Parade,ungeprüft,Jackson Parade,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,the Airways Hotel,Airways Hotel,unverändert,Airways Hotel,,-9.4497684,147.2160191,gefunden (manuell),"Airways Hotel, Jacksons Parade, Jacksons, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Grand Papua Hotel,Grand Papua Hotel,unverändert,Grand Papua Hotel,,-9.4790097,147.1505244,gefunden (manuell),"Grand Papua Hotel, Mary Street, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Mary Street,Mary Street,ungeprüft,Mary Street,,-9.4792028,147.1507294,gefunden,"Mary Street, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Waigani Road & Wards Road,Waigani Road & Wards Road,ungeprüft,Waigani Road & Wards Road,,-9.4476359,147.1826550,gefunden,"Ela Motors Waigani, Wards Road, Hohola, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Holiday Inn Express,Holiday Inn Express,ungeprüft,Holiday Inn Express,,-9.4453839,147.1823414,gefunden,"Holiday Inn Express Port Moresby, Islander Drive, Hohola North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Waigani Rd & Wards Rd,Waigani Rd & Wards Rd,ungeprüft,Waigani Rd & Wards Rd,,-9.4476359,147.1826550,gefunden,"Ela Motors Waigani, Wards Road, Hohola, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Holiday Inn,Holiday Inn,ungeprüft,Holiday Inn,,-9.4458740,147.1820409,gefunden,"Holiday Inn Port Moresby, Islander Drive, Hohola North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,the Holiday Inn,Holiday Inn,ungeprüft,Holiday Inn,,-9.4458740,147.1820409,gefunden,"Holiday Inn Port Moresby, Islander Drive, Hohola North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Ela Beach Hotel,Ela Beach Hotel,ungeprüft,Ela Beach Hotel,,-9.4793814,147.1546807,gefunden,"Ela Beach Hotel, Tr Moe Beach Road, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Ela Beach Road Renovated,Ela Beach Road Renovated,ungeprüft,Ela Beach Road Renovated,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Ela Beach,Ela Beach,ungeprüft,Ela Beach,,-9.4781564,147.1568260,gefunden (manuell),"Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,Coral Sea,Coral Sea,ungeprüft,Coral Sea,,-5.2127351,145.8140172,gefunden,"Coastwatchers Comfort Inn Hotel, Coralita Street, Kalibobo, Madang, Madang District, Madang, Momase Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,The Stanley Hotel & Suites,Stanley Hotel & Suites,ungeprüft,Stanley Hotel & Suites,,-9.4379061,147.1826876,gefunden,"Stanley Hotel and Suites, John Guise Drive, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Waigani,Waigani,ungeprüft,Waigani,,-9.4171055,147.1807853,gefunden,"Waigani, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,Loloata Island Resort,Loloata Island Resort,unverändert,Loloata Island Resort,,-9.5361736,147.2903425,gefunden (manuell),"Loloata Island Resort, Magi Highway, Tahira, Jason Farm, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Bootless Bay Little,Bootless Bay Little,ungeprüft,Bootless Bay Little,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,Hilton Port Moresby,Hilton Port Moresby,unverändert,Hilton Port Moresby,,-9.4495050,147.1795830,gefunden (manuell),"Hilton Port Moresby Hotel & Residences, Wards Road, Hohola, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Wards Rd,Wards Rd,ungeprüft,Wards Rd,,-9.4549087,147.1761576,gefunden,"Wards Road, Hohola, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Stanley Hotel & Suites,Stanley Hotel & Suites,ungeprüft,Stanley Hotel & Suites,,-9.4379061,147.1826876,gefunden,"Stanley Hotel and Suites, John Guise Drive, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Human Rights Watch,Human Rights Watch,ungeprüft,Human Rights Watch,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,the Port Moresby Golf Club,Port Moresby Golf Club,ungeprüft,Port Moresby Golf Club,,-9.4247408,147.1937693,gefunden (manuell),"Royal Port Moresby Golf Club, Magani Crescent, Erima Settlement, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Morata,Morata,ungeprüft,Morata,,-9.4060754,147.1883765,gefunden (manuell),"Morata, Port Moresby, National Capital District, Southern Region, 271, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Crocodylus,Crocodylus,ungeprüft,Crocodylus,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Australia,Australia,ungeprüft,Australia,,-9.4728904,147.1526687,gefunden,"PNG Australia Law and Justice Partnership, Champion Parade, Ela Beach, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Godwit Road,Godwit Road,ungeprüft,Godwit Road,,-9.4387598,147.1894662,gefunden,"Godwit Road, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Waigani China,Waigani China,ungeprüft,Waigani China,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Waigani France,Waigani France,ungeprüft,Waigani France,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Corner Champion Parade &,Corner Champion Parade &,ungeprüft,Corner Champion Parade &,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Indonesia,Indonesia,ungeprüft,Indonesia,,-2.6078346,141.0019170,gefunden,"Vanimo - Indonesia Border Road, Wutung, Vanimo-Green River District, Sandaun, Momase Region, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Kiroki Street,Kiroki Street,ungeprüft,Kiroki Street,,-9.4338999,147.1920456,gefunden,"Kiroki Street, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Gordons 5,Gordons 5,ungeprüft,Gordons 5,,-9.4496331,147.1908118,gefunden,"Gordons, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Japan,Japan,ungeprüft,Japan,,-9.4784427,147.1472378,gefunden,"Embassy of Japan in Papua New Guinea, Cuthbertson House, Cuthbertson Street, Ela Beach, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,"2nd Floor, Cuthbertson House",2nd Floor,ungeprüft,2nd Floor,,-9.4743301,147.1599504,gefunden,"Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,"2nd Floor, Cuthbertson House",Cuthbertson House,ungeprüft,Cuthbertson House,,-9.4784427,147.1472378,gefunden,"Embassy of Japan in Papua New Guinea, Cuthbertson House, Cuthbertson Street, Ela Beach, Port Moresby, National Capital District, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,ORG,Cuthbertson St New Zealand,Cuthbertson St New Zealand,ungeprüft,Cuthbertson St New Zealand,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Waigani Philippines,Waigani Philippines,ungeprüft,Waigani Philippines,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,"Lot 1,",Lot 1,ungeprüft,Lot 1,,-9.4743301,147.1599504,gefunden,"Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Islander Village,Islander Village,ungeprüft,Islander Village,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Hohola Taiwan,Hohola Taiwan,ungeprüft,Hohola Taiwan,,,,nicht gefunden,
+9,port_moresby_wikivoyage,FAC,Douglas Street United Kingdom,Douglas Street United Kingdom,ungeprüft,Douglas Street United Kingdom,,,,nicht gefunden,
+9,port_moresby_wikivoyage,ORG,Sec,Sec,ungeprüft,Sec,,-6.7113072,146.9917165,gefunden,"Lae Secondary School, Parer Street, Eriku, Lae, Lae District, Morobe, Momase Region, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Kiroki Street,Kiroki Street,ungeprüft,Kiroki Street,,-9.4338999,147.1920456,gefunden,"Kiroki Street, Gordon North, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,GPE,Waigani United States,Waigani United States,ungeprüft,Waigani United States,,,,nicht gefunden,
+9,port_moresby_wikivoyage,LOC,Sogeri Plateau,Sogeri Plateau,unverändert,Sogeri Plateau,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Sogeri,Sogeri,ungeprüft,Sogeri,,-9.4176101,147.4260564,gefunden,"Sogeri, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,the Kokoda Trail,Kokoda Trail,ungeprüft,Kokoda Trail,,-8.8789961,147.7349528,gefunden,"Kokoda Track, Kokoda, Sohe District, Oro, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,Yule Island,Yule Island,ungeprüft,Yule Island,,-8.8079698,146.5280596,gefunden,"Yule Island, Aivara, Kairuku-Hiri District, Central, Southern Region, Papua Niugini"
+9,port_moresby_wikivoyage,LOC,Central Province,Central Province,ungeprüft,Central Province,,-9.4607731,147.1572624,gefunden,"Central Province Civil & Identity Registry, Champion Parade, Hanuabada, Port Moresby, National Capital District, Southern Region, 121, Papua Niugini"
+9,port_moresby_wikivoyage,FAC,Owen's Corner,Owen Corner,ungeprüft,Owen Corner,,,,nicht gefunden,
+9,port_moresby_wikivoyage,GPE,Kokoda,Kokoda,ungeprüft,Kokoda,,-9.4700371,147.1836703,gefunden,"Kokoda Avenue, Three Mile, Port Moresby, National Capital District, Southern Region, 111, Papua Niugini"
