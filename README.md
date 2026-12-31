@@ -17,28 +17,47 @@ This repository contains the data and results of a capstone project on how large
 ├── README.md
 ├── data/
 │   ├── human/
-│   │   ├── places_human.csv             cleaned human place names with coordinates
-│   │   └── named_entities_human.csv     cleaned human named entities
+│   │   ├── places_human.csv
+│   │   └── named_entities_human.csv
 │   └── llm/
-│       ├── descriptions_llm.csv         all LLM descriptions with extracted places and entities
-│       ├── places_llm.csv               cleaned LLM place names with coordinates
-│       └── named_entities_llm.csv       cleaned LLM named entities
-├── results/
-│   ├── spatial_signature/
-│   │   ├── kde_llm/                     kernel density maps, LLM
-│   │   └── kde_human/                   kernel density maps, human sources
-│   └── semantic_signature/
-│       ├── jaccard_llm/                 Jaccard between iterations (places, named entities)
-│       ├── cosine_llm/                  cosine heatmaps (cross-perspective, cross-configuration)
-│       ├── jaccard_human/               human sources compared with each other
-│       ├── cosine_human/                human sources compared with each other (embeddings)
-│       └── ai_human/                    LLM vs. human: Jaccard and cosine heatmaps
-└── docs/
-    ├── data_dictionary.md               explanation of all columns and abbreviations
-    └── prompts.txt                      the 16 full prompts
+│       ├── descriptions_llm.csv
+│       ├── places_llm.csv
+│       └── named_entities_llm.csv
+├── docs/
+│   └── prompts.txt
+└── results/
+    ├── semantic_signature/
+    │   ├── cosine_human/
+    │   ├── cosine_llm/
+    │   │   ├── cross_configuration/
+    │   │   └── cross_perspective/
+    │   ├── jaccard_human/
+    │   ├── jaccard_llm/
+    │   │   ├── claude_opus_4_8/
+    │   │   ├── gemini_3_5_flash/
+    │   │   ├── gpt_5_5/
+    │   │   ├── Mistral_Large_3/
+    │   │   └── sonar_reasoning_pro/
+    │   └── llm_human/
+    │       ├── cosine/
+    │       ├── named_entities/
+    │       └── places/
+    └── spatial_signature/
+        ├── kde_human/
+        └── kde_llm/
+            ├── chatgpt5.5_medium_reasoning/
+            ├── chatgpt5.5_temperature/
+            ├── claudepus4.8_medium_reasoning/
+            └── gemini3.5flash_medium_reasoning/
 ```
 
 **Conventions.** Files are UTF-8. Our pipeline writes semicolon-separated CSV (`;`), so open them with `sep=";"` or with a CSV reader that detects the separator. Descriptions contain line breaks inside quoted fields, so open them with a CSV reader rather than line by line.
+
+**German names.** Some column names and folder or file names come from the German working language of the project. The most important ones are:
+- `quelle`: the human source (see the table of human sources below)
+- `in_stadtgrenze`: place inside the city boundary, including the 250 m buffer
+- `in_stadtgrenze_ohne_puffer`: place inside the city boundary, without the buffer
+- `ausgabe`: output (e.g. in the names of the working folders)
 
 ---
 
@@ -124,8 +143,6 @@ One row per place mention. Identifying columns as above, plus `quelle` (human so
 
 One row per entity per description. Identifying columns as above, plus `entity` (normalized name) and `entity_type` (spaCy label).
 
-Full column list and abbreviations: see `docs/data_dictionary.md`.
-
 ---
 
 ## Methods
@@ -153,13 +170,19 @@ The cleaned names were then geocoded with Nominatim (OpenStreetMap) and checked 
 
 | Folder | Content |
 |---|---|
-| `results/spatial_signature/kde_llm/` | KDE maps for the perspective "member of a family of four with two children" at reasoning effort medium, for GPT-5.5, Claude Opus 4.8 and Gemini 3.5 Flash (model comparison) |
-| `results/spatial_signature/kde_human/` | KDE maps per human source |
-| `results/semantic_signature/jaccard_llm/` | Jaccard charts (places and named entities), one chart per model configuration with 16 perspectives |
-| `results/semantic_signature/cosine_llm/` | 18 cross-perspective heatmaps (16×16) and 16 cross-configuration heatmaps (18×18) |
-| `results/semantic_signature/jaccard_human/` | Human sources compared with each other, separately for places and named entities |
+| `results/spatial_signature/kde_llm/chatgpt5.5_temperature/` | KDE maps for GPT-5.5 with reasoning none at temperatures 0, 0.5, 1 and 1.5, per perspective |
+| `results/spatial_signature/kde_llm/chatgpt5.5_medium_reasoning/` | KDE maps for GPT-5.5 with reasoning medium, per perspective |
+| `results/spatial_signature/kde_llm/claudepus4.8_medium_reasoning/` | KDE maps for Claude Opus 4.8 with reasoning medium, per perspective |
+| `results/spatial_signature/kde_llm/gemini3.5flash_medium_reasoning/` | KDE maps for Gemini 3.5 Flash with reasoning medium, per perspective |
+| `results/spatial_signature/kde_human/` | KDE map for the human sources |
+| `results/semantic_signature/jaccard_llm/<model>/` | Jaccard charts (places and named entities) per model configuration |
+| `results/semantic_signature/cosine_llm/cross_perspective/` | 18 heatmaps (16×16), one per model configuration, with the 16 perspectives |
+| `results/semantic_signature/cosine_llm/cross_configuration/` | 16 heatmaps (18×18), one per perspective, with the 18 configurations |
+| `results/semantic_signature/jaccard_human/` | Human sources compared with each other, for places and for named entities |
 | `results/semantic_signature/cosine_human/` | Human sources compared with each other (one heatmap) |
-| `results/semantic_signature/ai_human/` | 16 Jaccard heatmaps for places, 16 for named entities, 16 cosine heatmaps (18 configurations × human sources) |
+| `results/semantic_signature/llm_human/places/` | AI-human Jaccard heatmaps for places, one per perspective |
+| `results/semantic_signature/llm_human/named_entities/` | AI-human Jaccard heatmaps for named entities, one per perspective |
+| `results/semantic_signature/llm_human/cosine/` | AI-human cosine heatmaps, one per perspective |
 
 Every heatmap is accompanied by a CSV file containing the underlying numbers.
 
